@@ -1,0 +1,792 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080810">
+
+<title>Natusalmind12 | Roblox Creator</title>
+<meta name="description" content="Explore Roblox games created by Natusalmind12. Discover new experiences and the latest releases.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --bg: #080810;
+    --panel: #11111d;
+    --purple: #9665ff;
+    --text: #ffffff;
+    --muted: #9999ad;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+/* BACKGROUND */
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 650px;
+    height: 650px;
+    top: -350px;
+    left: 30%;
+    background: #773cff;
+    filter: blur(180px);
+    opacity: .17;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* NAVIGATION */
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    background: rgba(8,8,16,.82);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid #ffffff0c;
+}
+
+.logo {
+    font-size: 19px;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--purple);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+.nav-profile {
+    background: var(--purple);
+    color: white !important;
+    padding: 12px 18px;
+    border-radius: 8px;
+    transition: .25s;
+}
+
+.nav-profile:hover {
+    box-shadow: 0 0 25px #9665ff66;
+    transform: translateY(-2px);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 760px;
+    height: 95vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 130px 20px 80px;
+    position: relative;
+}
+
+.eyebrow {
+    color: #c9adff;
+    background: #9665ff16;
+    border: 1px solid #9665ff44;
+    padding: 10px 17px;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 32px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 9vw, 108px);
+    line-height: 1.02;
+    font-weight: 900;
+    letter-spacing: -7px;
+}
+
+.gradient {
+    background: linear-gradient(90deg,#a77bff,#e5d5ff,#8654ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero-description {
+    color: var(--muted);
+    max-width: 540px;
+    line-height: 1.9;
+    font-size: 14px;
+    margin: 28px 0 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+}
+
+.button {
+    padding: 16px 24px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 800;
+    transition: .25s;
+    display: inline-block;
+}
+
+.button:hover {
+    transform: translateY(-4px);
+}
+
+.primary {
+    background: var(--purple);
+    box-shadow: 0 8px 30px #9665ff30;
+}
+
+.secondary {
+    background: #ffffff08;
+    border: 1px solid #ffffff22;
+}
+
+/* STATS */
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    padding: 38px 20px;
+    border-top: 1px solid #ffffff10;
+    border-bottom: 1px solid #ffffff10;
+    background: #ffffff04;
+}
+
+.stat {
+    text-align: center;
+}
+
+.stat h2 {
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.stat p {
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-top: 8px;
+}
+
+/* GAMES */
+
+.games-section {
+    max-width: 1250px;
+    margin: auto;
+    padding: 115px 25px;
+}
+
+.section-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 20px;
+    margin-bottom: 42px;
+}
+
+.section-label {
+    color: var(--purple);
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    margin-bottom: 13px;
+}
+
+.section-top h2 {
+    font-size: clamp(35px,5vw,52px);
+    font-weight: 900;
+    letter-spacing: -3px;
+}
+
+.section-description {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 13px;
+}
+
+.refresh-button {
+    background: #ffffff0a;
+    color: white;
+    border: 1px solid #ffffff20;
+    border-radius: 8px;
+    padding: 13px 18px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 700;
+    transition: .2s;
+}
+
+.refresh-button:hover {
+    background: var(--purple);
+}
+
+#lastUpdated {
+    color: var(--muted);
+    font-size: 10px;
+    text-align: right;
+    margin-top: 10px;
+}
+
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 24px;
+}
+
+.game-card {
+    background: var(--panel);
+    border: 1px solid #ffffff10;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: .35s;
+}
+
+.game-card:hover {
+    transform: translateY(-8px);
+    border-color: #9665ff88;
+    box-shadow: 0 20px 45px #00000066;
+}
+
+.game-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    background: #20202e;
+}
+
+.game-info {
+    padding: 22px;
+}
+
+.game-info h3 {
+    font-size: 17px;
+    font-weight: 800;
+    margin-bottom: 11px;
+}
+
+.game-info p {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.8;
+    height: 40px;
+    overflow: hidden;
+}
+
+.game-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    color: #aaaabe;
+    font-size: 10px;
+    margin-top: 20px;
+}
+
+.play-button {
+    display: block;
+    text-align: center;
+    padding: 13px;
+    margin-top: 20px;
+    border: 1px solid #9665ff55;
+    background: #9665ff14;
+    color: #c9adff;
+    font-size: 11px;
+    font-weight: 900;
+    border-radius: 8px;
+    transition: .2s;
+}
+
+.play-button:hover {
+    background: var(--purple);
+    color: white;
+}
+
+.status {
+    grid-column: 1/-1;
+    text-align: center;
+    padding: 70px 20px;
+    color: var(--muted);
+    line-height: 2;
+}
+
+/* ABOUT */
+
+.about {
+    padding: 115px 20px;
+    text-align: center;
+    background: linear-gradient(180deg,transparent,#9665ff0b,transparent);
+}
+
+.about-content {
+    max-width: 650px;
+    margin: auto;
+}
+
+.about h2 {
+    font-size: clamp(32px,5vw,45px);
+    font-weight: 900;
+    letter-spacing: -2px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 2;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid #ffffff12;
+    padding: 35px 8%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+footer strong {
+    color: white;
+}
+
+/* SCROLL ANIMATIONS */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* MOBILE */
+
+@media(max-width:850px) {
+    .game-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .stats {
+        gap: 45px;
+    }
+}
+
+@media(max-width:600px) {
+    nav {
+        padding: 18px 5%;
+    }
+
+    .logo {
+        font-size: 15px;
+    }
+
+    .nav-links {
+        gap: 13px;
+        font-size: 10px;
+    }
+
+    .nav-profile {
+        padding: 10px;
+    }
+
+    .hero h1 {
+        letter-spacing: -3px;
+    }
+
+    .stats {
+        gap: 22px;
+    }
+
+    .stat h2 {
+        font-size: 22px;
+    }
+
+    .stat p {
+        font-size: 8px;
+    }
+
+    .game-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-top {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    #lastUpdated {
+        text-align: left;
+    }
+
+    .about h2 {
+        letter-spacing: -1px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <a href="#home" class="logo">NATUS<span>ALMIND12</span></a>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#games">Games</a>
+        <a href="#about">About</a>
+        <a class="nav-profile"
+           href="https://www.roblox.com/users/profile?username=Natusalmind12"
+           target="_blank" rel="noopener">
+           ROBLOX ↗
+        </a>
+    </div>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="eyebrow reveal">
+        INDEPENDENT ROBLOX CREATOR
+    </div>
+
+    <h1 class="reveal">
+        PLAY SOMETHING<br>
+        <span class="gradient">DIFFERENT.</span>
+    </h1>
+
+    <p class="hero-description reveal">
+        Welcome to my Roblox universe. Discover my games,
+        explore new worlds, and find your next favorite experience.
+        There's always something new to play.
+    </p>
+
+    <div class="hero-buttons reveal">
+
+        <a href="#games" class="button primary">
+            EXPLORE MY GAMES ↗
+        </a>
+
+        <a href="https://www.roblox.com/users/profile?username=Natusalmind12"
+           target="_blank" rel="noopener"
+           class="button secondary">
+            MY ROBLOX PROFILE
+        </a>
+
+    </div>
+</section>
+
+<!-- STATS -->
+
+<section class="stats reveal">
+
+    <div class="stat">
+        <h2 id="gameCount">—</h2>
+        <p>GAMES CREATED</p>
+    </div>
+
+    <div class="stat">
+        <h2>ROBLOX</h2>
+        <p>MY UNIVERSE</p>
+    </div>
+
+    <div class="stat">
+        <h2>24/7</h2>
+        <p>DISCOVER & PLAY</p>
+    </div>
+
+</section>
+
+<!-- GAMES -->
+
+<section class="games-section" id="games">
+
+    <div class="section-top reveal">
+
+        <div>
+            <div class="section-label">THE COLLECTION</div>
+
+            <h2>My Games<span class="gradient">.</span></h2>
+
+            <p class="section-description">
+                Discover every public experience I've created.
+            </p>
+        </div>
+
+        <div>
+            <button class="refresh-button" onclick="loadGames()">
+                ↻ Refresh Games
+            </button>
+
+            <p id="lastUpdated">Waiting for game data...</p>
+        </div>
+
+    </div>
+
+    <div class="game-grid" id="gameGrid">
+        <div class="status">
+            Loading Roblox experiences...
+        </div>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <div class="about-content reveal">
+
+        <div class="section-label">THE CREATOR</div>
+
+        <h2>
+            Made by <span class="gradient">Natusalmind12.</span>
+        </h2>
+
+        <p>
+            I'm a Roblox creator who loves building games,
+            experimenting with new ideas, and creating experiences
+            for players to enjoy.
+
+            This website is the home of my Roblox creations.
+            Check back to discover my newest releases!
+        </p>
+
+        <br><br>
+
+        <a class="button primary"
+           href="https://www.roblox.com/users/profile?username=Natusalmind12"
+           target="_blank" rel="noopener">
+            VISIT MY ROBLOX PROFILE ↗
+        </a>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <strong>NATUSALMIND12</strong>
+    <span>© 2026 Natusalmind12. All rights reserved.</span>
+    <a href="#home">BACK TO TOP ↑</a>
+</footer>
+
+<!-- GAME DATABASE CONNECTION -->
+
+<script>
+const GRID = document.getElementById("gameGrid");
+const COUNT = document.getElementById("gameCount");
+const UPDATED = document.getElementById("lastUpdated");
+
+function escapeHTML(value) {
+    return String(value ?? "").replace(/[&<>"']/g, char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#039;"
+    })[char]);
+}
+
+function formatNumber(number) {
+    return Intl.NumberFormat("en", {
+        notation: "compact",
+        maximumFractionDigits: 1
+    }).format(number || 0);
+}
+
+// SCROLL ANIMATIONS
+
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+        }
+    });
+}, { threshold: 0.12 });
+
+function observeElements() {
+    document.querySelectorAll(".reveal").forEach(element => {
+        observer.observe(element);
+    });
+}
+
+observeElements();
+
+// LOAD GAMES FROM AUTOMATIC DATABASE
+
+async function loadGames() {
+
+    UPDATED.textContent = "Checking for new games...";
+
+    try {
+
+        const response = await fetch(
+            "./games.json?updated=" + Date.now()
+        );
+
+        if (!response.ok) {
+            throw new Error("Game database not found yet.");
+        }
+
+        const data = await response.json();
+
+        COUNT.textContent = data.count;
+
+        if (!data.games || data.games.length === 0) {
+            GRID.innerHTML = `
+                <div class="status">
+                    No public Roblox games found yet.
+                </div>
+            `;
+            return;
+        }
+
+        GRID.innerHTML = data.games.map(game => {
+
+            const gameURL = game.rootPlaceId
+                ? `https://www.roblox.com/games/${game.rootPlaceId}/`
+                : "https://www.roblox.com/users/profile?username=Natusalmind12";
+
+            return `
+                <article class="game-card">
+
+                    <a href="${gameURL}" target="_blank" rel="noopener">
+                        <img
+                            class="game-image"
+                            src="${escapeHTML(game.thumbnailUrl || "")}"
+                            alt="${escapeHTML(game.name)}"
+                            loading="lazy"
+                        >
+                    </a>
+
+                    <div class="game-info">
+
+                        <h3>${escapeHTML(game.name)}</h3>
+
+                        <p>${escapeHTML(
+                            game.description || "Created by Natusalmind12."
+                        )}</p>
+
+                        <div class="game-meta">
+                            <span>👥 ${formatNumber(game.playing)} playing</span>
+                            <span>🎮 ${formatNumber(game.placeVisits)} visits</span>
+                        </div>
+
+                        <a class="play-button"
+                           href="${gameURL}"
+                           target="_blank"
+                           rel="noopener">
+                            PLAY ON ROBLOX ↗
+                        </a>
+
+                    </div>
+                </article>
+            `;
+        }).join("");
+
+        UPDATED.textContent =
+            "Last updated: " +
+            new Date(data.updatedAt).toLocaleString();
+
+    } catch (error) {
+
+        console.error(error);
+
+        GRID.innerHTML = `
+            <div class="status">
+                <h3>Game collection is being prepared.</h3>
+                <p>Your Roblox games will appear here automatically.</p>
+            </div>
+        `;
+
+        UPDATED.textContent = "Waiting for automatic setup...";
+    }
+}
+
+loadGames();
+
+// Refresh displayed data every five minutes.
+setInterval(loadGames, 5 * 60 * 1000);
+</script>
+
+</body>
+</html>
