@@ -1,9 +1,18 @@
 {
   "creator": "Natusalmind12",
   "userId": 1837789866,
-  "updatedAt": "2026-12-11T02:28:31.900763+00:00",
-  "count": 1,
+  "updatedAt": "2026-12-11T19:14:46.907899+00:00",
+  "count": 2,
   "games": [
+    {
+      "id": 10784635333,
+      "rootPlaceId": null,
+      "name": "+1 Throw Football 🏈 ",
+      "description": "🏈 +1 THROW FOOTBALL 🏈\n\nStep onto the floating stadium field, wind up your arm, and launch footballs down the course to rack up throws, power, and trophies! Every throw pushes you further down the studded sky track—how far can your arm take you?\n\n⚡ HOW TO PLAY\nThrow & Power Up: Launch footballs down the stadium lane to build your throw count and power.\n\nPush Down the Track: Blast past zones across the floating island course and chase massive distance records.\n\nUpgrade & Unlock: Visit the Shop and Upgrades to boost your throwing power, unlock new gear, and climb the leaderboards.\n\nCompete & Explore: Track your progress in the Index, check out Players in the server, and jump into Events for extra rewards.\n\n🔥 GAME FEATURES\nBright studded sky-island stadium map with multi-zone progression\n\nSatisfying +1 Throw and power scaling loop\n\nIndex, Shop, Upgrades, Players, and Event menus ready to explore\n\nBuilt for quick sessions, big distance throws, and high-score grinding\n\n👍 Like & Favorite ",
+      "playing": 0,
+      "placeVisits": 1,
+      "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-efc038f21d6b32578d4606d2c8b228fb/512/512/Image/Png/noFilter"
+    },
     {
       "id": 10782303327,
       "rootPlaceId": null,
