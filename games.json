@@ -1,8 +1,17 @@
-
 {
   "creator": "Natusalmind12",
-  "userId": null,
-  "updatedAt": null,
-  "count": 0,
-  "games": []
+  "userId": 1837789866,
+  "updatedAt": "2026-12-11T02:28:31.900763+00:00",
+  "count": 1,
+  "games": [
+    {
+      "id": 10782303327,
+      "rootPlaceId": null,
+      "name": "Mining Empire ⛏️ [BETA]",
+      "description": "⛏️ MINING EMPIRE 💎\nBy ItzEnkay's Games\n\nSwing your pickaxe, smash glowing Ores, uncover rare RNG finds, hatch pets, and build the richest mining empire!\n\n🎁 CODES:\nRedeem in the Codes menu for instant Coins & Gems:\n• RELEASE, BETA, GEMS15, COINS1K, EMPIRE25\n\n🔥 FEATURES:\n• Mine & Sell: Smash rocks, fill your backpack, and cash in for Coins.\n• Rare RNG Drops: Discover rare ores & geodes with epic cutscenes and auras.\n• Zones & Rebirths: Unlock deeper zones, upgrade gear, and Rebirth for a permanent +50% Coins boost!\n• Pets & Events: Hatch eggs, equip trails, use TNT, and join Rush Hour & Admin Events.\n\n👍 Like & Favorite for new codes and updates!",
+      "playing": 0,
+      "placeVisits": 0,
+      "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-f1639ba0733e4c18c0e5e1e5f1d4da7b/512/512/Image/Png/noFilter"
+    }
+  ]
 }
