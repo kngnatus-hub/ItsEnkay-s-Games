@@ -1,9 +1,18 @@
 {
   "creator": "Natusalmind12",
   "userId": 1837789866,
-  "updatedAt": "2026-12-16T21:36:32.632819+00:00",
-  "count": 2,
+  "updatedAt": "2026-12-17T02:07:32.026027+00:00",
+  "count": 3,
   "games": [
+    {
+      "id": 10788905628,
+      "rootPlaceId": null,
+      "name": "Lasso an Animal",
+      "description": "You try to lasso animals in a loop that NEVER gets boring",
+      "playing": 0,
+      "placeVisits": 0,
+      "thumbnailUrl": "https://t7.rbxcdn.com/180DAY-88edbd4c22e4a1b7ef17bb94d78ebde1"
+    },
     {
       "id": 10784635333,
       "rootPlaceId": null,
