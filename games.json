@@ -1,18 +1,9 @@
 {
   "creator": "Natusalmind12",
   "userId": 1837789866,
-  "updatedAt": "2026-12-28T16:01:22.995376+00:00",
-  "count": 3,
+  "updatedAt": "2026-12-29T00:53:26.517624+00:00",
+  "count": 1,
   "games": [
-    {
-      "id": 10788905628,
-      "rootPlaceId": null,
-      "name": "Lasso an Animal",
-      "description": "You try to lasso animals in a loop that NEVER gets boring",
-      "playing": 0,
-      "placeVisits": 0,
-      "thumbnailUrl": "https://t7.rbxcdn.com/180DAY-88edbd4c22e4a1b7ef17bb94d78ebde1"
-    },
     {
       "id": 10784635333,
       "rootPlaceId": null,
@@ -21,15 +12,6 @@
       "playing": 0,
       "placeVisits": 5,
       "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-efc038f21d6b32578d4606d2c8b228fb/512/512/Image/Png/noFilter"
-    },
-    {
-      "id": 10782303327,
-      "rootPlaceId": null,
-      "name": "Mining Empire ⛏️ [BETA]",
-      "description": "⛏️ MINING EMPIRE 💎\nBy ItzEnkay's Games\n\nSwing your pickaxe, smash glowing Ores, uncover rare RNG finds, hatch pets, and build the richest mining empire!\n\n🎁 CODES:\nRedeem in the Codes menu for instant Coins & Gems:\n• RELEASE, BETA, GEMS15, COINS1K, EMPIRE25\n\n🔥 FEATURES:\n• Mine & Sell: Smash rocks, fill your backpack, and cash in for Coins.\n• Rare RNG Drops: Discover rare ores & geodes with epic cutscenes and auras.\n• Zones & Rebirths: Unlock deeper zones, upgrade gear, and Rebirth for a permanent +50% Coins boost!\n• Pets & Events: Hatch eggs, equip trails, use TNT, and join Rush Hour & Admin Events.\n\n👍 Like & Favorite for new codes and updates!",
-      "playing": 0,
-      "placeVisits": 2,
-      "thumbnailUrl": "https://tr.rbxcdn.com/180DAY-f1639ba0733e4c18c0e5e1e5f1d4da7b/512/512/Image/Png/noFilter"
     }
   ]
 }
